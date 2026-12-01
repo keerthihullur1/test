@@ -1,1 +1,2 @@
 content of file.txt
+this the new content of file.txt
